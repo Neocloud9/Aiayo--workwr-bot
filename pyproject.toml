@@ -29,6 +29,7 @@ dev = [
 ]
 [tool.setuptools]
 py-modules = ["autoyield_worker_bot"]
+[tool.vercel] entrypoint = "Autoyield_worker_bot.py"
 
 
 
